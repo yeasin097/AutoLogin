@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Quick Re-Login</title>
+  <style>
+    body { font-family: system-ui, sans-serif; width: 320px; padding: 14px; }
+    label { display: block; margin: 10px 0 4px; font-weight: 600; }
+    input[type=email] { width: 100%; padding: 6px; box-sizing: border-box; }
+    button { margin-top: 12px; padding: 6px 14px; }
+    #status { color: green; margin-left: 8px; }
+    p { color: #555; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h3>Quick Re-Login</h3>
+  <label for="email">Your Google account email</label>
+  <input id="email" type="email" placeholder="you@example.edu">
+  <label for="password">Password (leave empty to type it yourself)</label>
+  <input id="password" type="password" style="width:100%;padding:6px;box-sizing:border-box">
+  <label><input id="enabled" type="checkbox"> Enabled</label>
+  <button id="save">Save</button><span id="status"></span>
+  <p>Saved only on this PC (chrome.storage.local), never synced or sent anywhere.
+     It is not encrypted: anyone using this Windows account can read it. Install on your home PC only.</p>
+  <script src="options.js"></script>
+</body>
+</html>

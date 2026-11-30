@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Re-Login for Gmail",
+  "version": "1.0.0",
+  "description": "When Google signs you out, jumps straight back to the sign-in page for your account and picks it for you. You only confirm with your passkey or saved password.",
+  "permissions": ["storage"],
+  "options_page": "options.html",
+  "action": { "default_popup": "options.html", "default_title": "Quick Re-Login settings" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://accounts.google.com/*",
+        "https://www.google.com/gmail/*",
+        "https://workspace.google.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
